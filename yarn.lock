@@ -5753,10 +5753,10 @@ mongodb@~6.20.0:
     bson "^6.10.4"
     mongodb-connection-string-url "^3.0.2"
 
-mongoose@8.24.10:
-  version "8.24.10"
-  resolved "https://registry.yarnpkg.com/mongoose/-/mongoose-8.24.10.tgz#eac4caba10758517a5707bad5867fbb03336d099"
-  integrity sha512-mvIBeudAZjSXteYMl66KA/2SJoTPAYqkkFLiZK5mzrquNDbDwmtvnK9azSRXKz0TWcCcc5ATG6WiOU0qsp2xNw==
+mongoose@8.24.13:
+  version "8.24.13"
+  resolved "https://registry.yarnpkg.com/mongoose/-/mongoose-8.24.13.tgz#18fde896bda461af125645adc6e3e46966141151"
+  integrity sha512-+GST5kx+Lo6Tr0FzdYRbeziqra371I/Nq4IqsZqc7m6pghIzQc8cXLvzWdzT9D6rVdMt5fdzih9qDiZ/5H8QlA==
   dependencies:
     bson "^6.10.4"
     kareem "2.6.3"
