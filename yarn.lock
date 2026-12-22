@@ -1889,10 +1889,10 @@ bson@^6.10.4:
   resolved "https://registry.yarnpkg.com/bson/-/bson-6.10.4.tgz#d530733bb5bb16fb25c162e01a3344fab332fd2b"
   integrity sha512-WIsKqkSC0ABoBJuT1LEX+2HEvNmNKKgnTAyd0fL8qzK4SH2i9NXg+t08YtdZp/V9IZ33cxe3iV4yM0qg8lMQng==
 
-bson@^7.3.4:
-  version "7.3.4"
-  resolved "https://registry.yarnpkg.com/bson/-/bson-7.3.4.tgz#5ecd7387584e20324dd105e23eeb063fc0d95bb3"
-  integrity sha512-eb33j2Ha6xgygjJ8bhI3sYaI9cLAbSaopZLRJQ5/rxk32XyBSoVVcbeHIzVGJx1SyQpyyoElkoEZgQrg+RVVoA==
+bson@^8.0.0:
+  version "8.0.0"
+  resolved "https://registry.yarnpkg.com/bson/-/bson-8.0.0.tgz#fdf2bda3911ab5131eccdea34e08fcfbe8b43cd6"
+  integrity sha512-py2/nZGPClGdmb3knnAT5IS3QfEkJ0akwd4cIi+VEcihCmgG4+YMSYoGaFMBQ3Tq6rtk7hiScd3El+p+M4gtOw==
 
 buffer@^5.1.0:
   version "5.2.1"
@@ -5721,10 +5721,10 @@ mongodb-connection-string-url@^3.0.2:
     "@types/whatwg-url" "^11.0.2"
     whatwg-url "^14.1.0 || ^13.0.0"
 
-mongodb-connection-string-url@^7.0.2:
-  version "7.0.3"
-  resolved "https://registry.yarnpkg.com/mongodb-connection-string-url/-/mongodb-connection-string-url-7.0.3.tgz#c88676fc7cda77f700e9afab2a332246bcf0d016"
-  integrity sha512-5I/pX3C2gPEz1EDdYMdZwBx1b/jE/f+J+KItSUJ02uQZ66bbe7kHKjv2uqCHJWaMCagem3dyfWqoAcv+XYZ6aw==
+mongodb-connection-string-url@^8.0.0:
+  version "8.0.0"
+  resolved "https://registry.yarnpkg.com/mongodb-connection-string-url/-/mongodb-connection-string-url-8.0.0.tgz#446ffdb606ee78c29e5fd84f9e9590d7d6d0761f"
+  integrity sha512-2YzbpY67lycBnOyCu0mRXgwoHnG3Zdbcj6EhD9H7Ux+CU2lZoxPpfpO9egT5FvYcX3WKy3kVJXWBgtJ9EDPblA==
   dependencies:
     "@types/whatwg-url" "^13.0.0"
     whatwg-url "^15.0.1"
@@ -5742,14 +5742,14 @@ mongodb@^3.6.4:
   optionalDependencies:
     saslprep "^1.0.0"
 
-mongodb@^7.0.0:
-  version "7.10.0"
-  resolved "https://registry.yarnpkg.com/mongodb/-/mongodb-7.10.0.tgz#6b0d3b6bfaab320e7e61b3dbd129d848f23064b4"
-  integrity sha512-BQuCo2KC+3iqWKYDJNMX3m/v5brHryW8HFzNLhZ0JVhfAxmAYd9n7bnFrbUj01vhQB6jc3EibillgxioT9ruxw==
+mongodb@^8.0.0:
+  version "8.0.0"
+  resolved "https://registry.yarnpkg.com/mongodb/-/mongodb-8.0.0.tgz#5434c860aa7941f8e37c15e1c91f722d759bbbcb"
+  integrity sha512-xE/jH653Jln/7OOcZ70+P213zePeXdlcEDAje1ojLeWb6IAk9NxvSDh0ETcNFf5Gvjzv62J3lMYE6w4Cv81K7g==
   dependencies:
     "@mongodb-js/saslprep" "^1.5.0"
-    bson "^7.3.4"
-    mongodb-connection-string-url "^7.0.2"
+    bson "^8.0.0"
+    mongodb-connection-string-url "^8.0.0"
 
 mongodb@~6.20.0:
   version "6.20.0"
